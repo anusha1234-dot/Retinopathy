@@ -1,0 +1,101 @@
+{
+  "E1_baseline": {
+    "model_path": "saved_model/versions/cnn_v1.h5",
+    "tta": false,
+    "test_accuracy": 0.6792,
+    "balanced_accuracy": 0.4458,
+    "qwk": 0.6327,
+    "macro_f1": 0.4357,
+    "weighted_f1": 0.65,
+    "roc_auc_ovr": 0.8583,
+    "num_test_samples": 586,
+    "per_grade": {
+      "0 - No DR": {
+        "sensitivity": 0.9652,
+        "specificity": 0.786
+      },
+      "1 - Mild": {
+        "sensitivity": 0.5833,
+        "specificity": 0.8593
+      },
+      "2 - Moderate": {
+        "sensitivity": 0.4783,
+        "specificity": 0.8965
+      },
+      "3 - Severe": {
+        "sensitivity": 0.0323,
+        "specificity": 0.9928
+      },
+      "4 - Proliferative": {
+        "sensitivity": 0.1702,
+        "specificity": 0.9963
+      }
+    }
+  },
+  "E2_adaptive": {
+    "model_path": "saved_model/versions/cnn_v2.h5",
+    "tta": false,
+    "test_accuracy": 0.7235,
+    "balanced_accuracy": 0.4576,
+    "qwk": 0.7242,
+    "macro_f1": 0.4528,
+    "weighted_f1": 0.685,
+    "roc_auc_ovr": 0.8683,
+    "num_test_samples": 586,
+    "per_grade": {
+      "0 - No DR": {
+        "sensitivity": 0.9547,
+        "specificity": 0.903
+      },
+      "1 - Mild": {
+        "sensitivity": 0.2667,
+        "specificity": 0.9544
+      },
+      "2 - Moderate": {
+        "sensitivity": 0.7764,
+        "specificity": 0.7647
+      },
+      "3 - Severe": {
+        "sensitivity": 0.2903,
+        "specificity": 0.9838
+      },
+      "4 - Proliferative": {
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      }
+    }
+  },
+  "E2_adaptive_tta": {
+    "model_path": "saved_model/versions/cnn_v2.h5",
+    "tta": true,
+    "test_accuracy": 0.727,
+    "balanced_accuracy": 0.457,
+    "qwk": 0.7475,
+    "macro_f1": 0.4521,
+    "weighted_f1": 0.683,
+    "roc_auc_ovr": 0.8683,
+    "num_test_samples": 586,
+    "per_grade": {
+      "0 - No DR": {
+        "sensitivity": 0.9477,
+        "specificity": 0.9231
+      },
+      "1 - Mild": {
+        "sensitivity": 0.15,
+        "specificity": 0.9734
+      },
+      "2 - Moderate": {
+        "sensitivity": 0.8323,
+        "specificity": 0.7247
+      },
+      "3 - Severe": {
+        "sensitivity": 0.3548,
+        "specificity": 0.9892
+      },
+      "4 - Proliferative": {
+        "sensitivity": 0.0,
+        "specificity": 1.0
+      }
+    }
+  }
+}

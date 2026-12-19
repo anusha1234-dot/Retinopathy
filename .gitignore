@@ -1,6 +1,6 @@
 ﻿data/
-models/*.pth
-models/*.json
+saved_model/*.h5
+saved_model/*.keras
 __pycache__/
 .venv/
 *.zip
